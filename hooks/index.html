@@ -126,6 +126,7 @@ details.onfile .sv{color:var(--muted);font-size:13px;}
 .wins{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;}
 .win{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;transition:box-shadow .15s ease,transform .1s ease;}
 .win:hover{box-shadow:0 8px 24px rgba(53,87,183,.16);}
+.win.earner:hover{box-shadow:none;}
 .win img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;background:var(--panel);}
 .win .wb{padding:11px 12px 13px;}
 .win .wtag{font-size:10.5px;letter-spacing:1.2px;text-transform:uppercase;font-weight:800;color:var(--violet);}
@@ -463,6 +464,26 @@ function renderWins(items, tabWindow){
   }).join('') + '</div>';
 }
 
+/* The What's Selling TRYBE row (Nick, 2026-12-01): creators ranked on what TRYBE credits them, each with the
+   video of theirs we have put the most ad spend behind. A TRYBE video has no public page, so a card is not a
+   link. The row says nothing until the turn has filled it. */
+function renderEarners(b, tabWindow){
+  var items = (b.items || []).filter(function(w){ return w && w.sales && typeof w.sales.figure === 'string'; });
+  if(!items.length) return '';
+  return (b.heading ? '<div class="eyebrow">' + rich(b.heading) + '</div>' : '')
+    + (b.note ? '<p class="pk">' + rich(b.note) + '</p>' : '')
+    + '<div class="wins">' + items.map(function(w){
+      var dates = !sameWindow(w.sales.window, tabWindow) ? windowDates(w.sales.window) : '';
+      return '<div class="win earner">'
+        + '<img src="' + attr(w.image) + '" alt="' + attr(w.image_alt) + '" loading="lazy">'
+        + '<div class="wb"><div class="wq">' + rich(w.quote) + '</div>'
+        + '<div class="wm"><span>' + esc(w.name) + '</span><b>' + esc(w.sales.figure) + '</b></div>'
+        + (w.sales.note ? '<div class="wn">' + esc(w.sales.note) + '</div>' : '')
+        + (dates ? '<div class="wn wd">' + esc(dates) + '</div>' : '')
+        + '</div></div>';
+    }).join('') + '</div>';
+}
+
 function renderFork(options){
   return '<div class="fork">' + (options || []).map(function(o){
     var go = o.target_slug ? ('openSlug(\'' + esc(o.target_slug) + '\')')
@@ -583,6 +604,8 @@ function renderBlocks(tab, blocks, win){
           + (b.note ? ' <b>' + rich(b.note) + '</b>' : '') + '</div>';
       case 'wins':
         return renderWins(b.items, win);
+      case 'trybe_earners':
+        return renderEarners(b, win);
       case 'fork':
         return renderFork(b.options);
       case 'picker':

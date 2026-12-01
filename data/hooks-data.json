@@ -22589,7 +22589,7 @@
         },
         {
           "block": "northstar",
-          "text": "**Every figure here is TikTok Shop sales for that one video.** Nothing else is folded in. It is the same number you can see against the video in your own TikTok Shop dashboard, counted over the last 90 days, with the order count beside it."
+          "text": "**Every figure in this list is TikTok Shop sales for that one video.** Nothing else is folded in. It is the same number you can see against the video in your own TikTok Shop dashboard, counted over the last 90 days, with the order count beside it."
         },
         {
           "block": "wins",
@@ -23082,7 +23082,110 @@
         },
         {
           "block": "northstar",
-          "text": "**TRYBE pays separately and it is not in the numbers above.** If we pick your video up and run it as a paid ad, that earns on TRYBE's own count of the sales it drove, and you will see it in TRYBE rather than here. We pay commission on what TRYBE credits you, never on what the ad platform reports, because the platform claims a far larger number than it passes through. Keeping the two apart on this page is the only way the figures above stay checkable against your own dashboard."
+          "text": "**TRYBE pays separately and it is not in the numbers above.** If we pick your video up and run it as a paid ad, that earns on TRYBE's own count of the sales it drove, and you will see it in TRYBE, never in the list above. We pay commission on what TRYBE credits you, never on what the ad platform reports, because the platform claims a far larger number than it passes through. Keeping the two apart on this page is the only way the figures above stay checkable against your own dashboard."
+        },
+        {
+          "block": "trybe_earners",
+          "heading": "Top earners in our ads",
+          "note": "**These creators earn the most from our TRYBE ads.** The figure is what TRYBE credits that creator over the last 90 days, all of their ads together, the same number you see in TRYBE and are paid commission on. Each card shows the video of theirs we have put the most ad spend behind, with the line it opens with. Get your video into TRYBE and you could be here next.",
+          "items": [
+            {
+              "image": "https://cdn.jointrybe.com/tmp/thumbnail_118b4fcb-70a8-43c8-8ccf-0c671f4a1df1.jpg",
+              "image_alt": "Creator video",
+              "quote": "“Not 6, not 12. You get 24 cans in this 4 flavor variety pack.”",
+              "name": "Greg C.",
+              "sales": {
+                "figure": "$6,119",
+                "note": "TRYBE · 74 sales",
+                "source": "trybe",
+                "window": {
+                  "start": "2026-09-02",
+                  "end": "2026-11-30"
+                },
+                "as_of": "2026-11-30"
+              }
+            },
+            {
+              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/6c50ef17-cf16-436c-a09e-292cbd678f49/thumbnail_6c50ef17-cf16-436c-a09e-292cbd678f49.jpg",
+              "image_alt": "Creator video",
+              "quote": "“I've been waiting for this. Holy cow.”",
+              "name": "Caleb G.",
+              "sales": {
+                "figure": "$2,635",
+                "note": "TRYBE · 33 sales",
+                "source": "trybe",
+                "window": {
+                  "start": "2026-09-02",
+                  "end": "2026-11-30"
+                },
+                "as_of": "2026-11-30"
+              }
+            },
+            {
+              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/de913385-a0aa-41dc-829d-2d7946cd75bf/thumbnail_de913385-a0aa-41dc-829d-2d7946cd75bf.jpg",
+              "image_alt": "Creator video",
+              "quote": "“You guys, Kenetik just dropped the most insane sale I have ever seen.”",
+              "name": "Ana H.",
+              "sales": {
+                "figure": "$1,109",
+                "note": "TRYBE · 14 sales",
+                "source": "trybe",
+                "window": {
+                  "start": "2026-09-02",
+                  "end": "2026-11-30"
+                },
+                "as_of": "2026-11-30"
+              }
+            },
+            {
+              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/71cf773b-c931-4426-b655-b042064b87af/thumbnail_71cf773b-c931-4426-b655-b042064b87af.jpg",
+              "image_alt": "Creator video",
+              "quote": "“I did not expect raspberry lychee to be this good.”",
+              "name": "Diana A.",
+              "sales": {
+                "figure": "$989",
+                "note": "TRYBE · 10 sales",
+                "source": "trybe",
+                "window": {
+                  "start": "2026-09-02",
+                  "end": "2026-11-30"
+                },
+                "as_of": "2026-11-30"
+              }
+            },
+            {
+              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/2d626abd-0477-4208-a7de-965b68681142/thumbnail_2d626abd-0477-4208-a7de-965b68681142.jpg",
+              "image_alt": "Creator video",
+              "quote": "“12 grams of ketones so your brain is actually getting fuel.”",
+              "name": "KJ R.",
+              "sales": {
+                "figure": "$741",
+                "note": "TRYBE · 8 sales",
+                "source": "trybe",
+                "window": {
+                  "start": "2026-09-02",
+                  "end": "2026-11-30"
+                },
+                "as_of": "2026-11-30"
+              }
+            },
+            {
+              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/c69a804a-df0f-4c5b-a273-5c15857b790c/thumbnail_c69a804a-df0f-4c5b-a273-5c15857b790c.jpg",
+              "image_alt": "Creator video",
+              "quote": "“Oh, we're still drinking Kenetik. And my reason's simple. I drink this, I don't have a crash at the end of the day.”",
+              "name": "Brandon H.",
+              "sales": {
+                "figure": "$506",
+                "note": "TRYBE · 6 sales",
+                "source": "trybe",
+                "window": {
+                  "start": "2026-09-02",
+                  "end": "2026-11-30"
+                },
+                "as_of": "2026-11-30"
+              }
+            }
+          ]
         },
         {
           "block": "divider"
@@ -32404,7 +32507,8 @@
       "decisions",
       "tabs[top-10-now].layout[wins].items[].sales",
       "tabs[top-3].layout[section].blocks[wins].items[].sales",
-      "start_here.layout[wins].items[].sales"
+      "start_here.layout[wins].items[].sales",
+      "tabs[top-10-now].layout[trybe_earners].items"
     ],
     "unknown_is_never_zero": "A line no video has been read against carries UNKNOWN on every proof field and says so in its own how.",
     "_who_writes_what": "The turn (scripts/flywheel_turn.py through scripts/cs_helpers/flywheel_hub.py) writes top_now, hooks[].proof, hooks[].rules, hooks[].angle_id_proposed and rules_version on every run, and changes_pending on a decide run, and nothing else. `updated` stays editorial: a machine refresh must never restate a date a person set. rules_version MOVED from editorial to machine on 2026-09-16 (workplan 7-3): it was editorial only because nothing wrote it, and every publish now re-runs the rule reader over every row against the current references and stamps what the rules were. The console's deliberate write lane (kind hook_swap) is the only writer that moves a placement: it applies one approved swap, appends the receipt to decisions and stamps hooks[].entered. Every one of these writes goes through scripts/hubs_writer.py, which records what it changed under _changes, the repo's own record that the publish leaves out (CR-1).",
