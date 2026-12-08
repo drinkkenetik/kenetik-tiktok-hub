@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kenetik, HSA/FSA</title><meta name="robots" content="noindex">
+<meta name="generator" content="kenetik-growth-system scripts/brief_page.py">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14121C;--ink2:#4F4C5C;--muted:#8D8A99;--line:#E7E4EE;--panel:#F6F4FA;
+--violet:#5A3E9E;--royal:#3557B7;--sky:#2A9AD3;--bad:#D93A2B;--ok:#1F8A5B;
+--grad:linear-gradient(90deg,#7B2A86 0%,#5A3E9E 30%,#3557B7 62%,#2A9AD3 100%);
+--display:'Inter Tight','Helvetica Neue',Arial,sans-serif;--text:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;}
+*{box-sizing:border-box;} body{margin:0;font-family:var(--text);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;}
+.lnk{color:var(--royal);font-weight:700;text-decoration:underline;text-underline-offset:2px;}
+.band{background:var(--grad);color:#fff;}
+.band-in{max-width:1160px;margin:0 auto;padding:16px 40px 14px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;}
+.wordmark{font-family:var(--display);font-weight:900;font-size:22px;letter-spacing:4px;color:#fff;text-decoration:none;}
+.band small{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:.85;margin-top:2px;font-weight:600;}
+.backlink{margin-left:auto;font-size:12px;font-weight:700;letter-spacing:.6px;color:#fff;text-decoration:none;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);}
+.main{max-width:1160px;margin:0 auto;padding:36px 40px 80px;}
+h1{font-family:var(--display);font-weight:900;font-size:40px;line-height:1.05;letter-spacing:-.8px;margin:0 0 10px;text-wrap:balance;}
+.sub{color:var(--ink2);font-size:17px;line-height:1.55;}
+.big{font-family:var(--display);font-size:30px;line-height:1.22;font-weight:800;letter-spacing:-.5px;color:var(--ink);background:var(--panel);border-radius:18px;padding:26px 28px;}
+.big b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.big.alt{background:#fff;border:1px solid var(--line);}
+.eyebrow{font-family:var(--display);color:var(--violet);font-weight:800;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;margin:40px 0 12px;}
+.msgs{display:flex;flex-direction:column;gap:12px;}
+.msg{display:flex;gap:18px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:#fff;}
+.mnum{flex:0 0 34px;font-family:var(--display);font-weight:900;font-size:30px;line-height:1.1;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.mbody{flex:1 1 auto;min-width:0;}
+.mhead{font-family:var(--display);font-size:22px;font-weight:800;line-height:1.25;letter-spacing:-.3px;color:var(--ink);}
+.msay{font-size:15px;font-weight:500;line-height:1.5;color:var(--ink2);margin-top:14px;background:var(--panel);border-radius:12px;padding:12px 16px;}
+.mwhy{font-size:16.5px;line-height:1.55;color:var(--ink);margin-top:10px;}
+.msay span,.mwhy span{display:block;font-family:var(--display);font-size:11px;letter-spacing:1.6px;text-transform:uppercase;font-weight:800;color:var(--violet);margin-bottom:4px;}
+.mwhy span{color:var(--muted);}
+.northstar{background:var(--panel);padding:16px 20px;border-radius:14px;}
+.northstar p{margin:0;font-size:16px;line-height:1.6;color:var(--ink2);} .northstar b{color:var(--ink);}
+.twocol{display:flex;gap:14px;align-items:stretch;}
+.pillar{flex:1 1 0;min-width:0;border-radius:14px;padding:16px 18px;border:1px solid var(--line);}
+.pillar h4{margin:0 0 8px;font-family:var(--display);font-size:13px;letter-spacing:1.6px;text-transform:uppercase;font-weight:800;}
+.pillar.pos h4{color:var(--ok);} .pillar.neg h4{color:var(--bad);}
+.pillar ul{list-style:none;margin:0;padding:0;}
+.pillar li{position:relative;padding:6px 0 6px 24px;font-size:14px;line-height:1.5;color:var(--ink2);} .pillar li b{color:var(--ink);}
+.pillar.pos li:before{content:"\2713";position:absolute;left:0;color:var(--ok);font-weight:800;}
+.pillar.neg li:before{content:"\2715";position:absolute;left:0;color:var(--bad);font-weight:800;}
+.recap{margin-top:40px;background:var(--grad);color:#fff;border-radius:18px;padding:24px 26px;}
+.recap h3{margin:0 0 9px;font-family:var(--display);font-weight:900;font-size:22px;}
+.recap p{margin:0;font-size:15.5px;line-height:1.6;color:rgba(255,255,255,.92);} .recap b{color:#fff;}
+.say,.rule{margin:14px 2px 0;font-size:15px;line-height:1.55;color:var(--ink2);} .say b{color:var(--ink);font-weight:700;}
+.say span,.rule .lbl{display:inline-block;margin-right:10px;font-family:var(--display);font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--royal);}
+@media(max-width:760px){.band-in{padding:12px 16px;}.wordmark{font-size:18px;}.main{padding:22px 16px 56px;}
+h1{font-size:30px;}.big{font-size:22px;padding:20px;}.twocol{flex-direction:column;}.msg{padding:16px;gap:12px;}.mnum{flex-basis:24px;font-size:24px;}.mhead{font-size:19px;}}
+.formula{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
+.step{position:relative;overflow:hidden;background:var(--panel);border-radius:16px;padding:22px 20px 20px;}
+.step::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--grad);}
+.step .sh{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.step .sn{display:inline-flex;flex:none;width:30px;height:30px;border-radius:50%;background:var(--grad);color:#fff;font-family:var(--display);font-weight:900;font-size:14px;align-items:center;justify-content:center;}
+.step .st{font-family:var(--display);font-size:18px;font-weight:800;letter-spacing:-.2px;color:var(--ink);}
+.step p{margin:0;font-size:15px;line-height:1.55;color:var(--ink2);}
+.step p b{font-weight:700;color:var(--ink);}
+.step.cta{background:linear-gradient(135deg,#7B2A86 0%,#5A3E9E 50%,#3557B7 100%);}
+.step.cta::before{display:none;}
+.step.cta .sn{background:#fff;color:var(--violet);}
+.step.cta .st,.step.cta p,.step.cta p b{color:#fff;}
+.note{font-size:14.5px;line-height:1.55;color:var(--ink2);margin:12px 2px 0;}
+.hook{display:flex;gap:18px;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:#fff;}
+@media(max-width:760px){.hook{padding:16px;gap:12px;}}
+</style></head>
+<body>
+<header class="band"><div class="band-in"><div><a class="wordmark" href="/">KENETIK</a><small>Brief &middot; HSA/FSA</small></div><a class="backlink" href="/">&larr; Creator Hub</a></div></header>
+<main class="main">
+<h1>Spend your FSA money on brain fuel</h1><div class="sub">Quick videos for our HSA/FSA ads. Kenetik can be bought with HSA or FSA funds through Truemed, for people who qualify, and a lot of FSA money resets at the end of the year.</div><style>.checklist{list-style:none;margin:0;padding:0;display:grid;gap:8px;}.checklist label{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:16px;line-height:1.45;cursor:pointer;}.checklist input{flex:0 0 auto;width:20px;height:20px;margin:1px 0 0;accent-color:var(--violet);}.checklist input:checked+span{color:var(--muted);text-decoration:line-through;}</style><div class="eyebrow">The checklist</div><ul class="checklist"><li><label><input type="checkbox"><span>Film it this week, while FSA money is still there to spend.</span></label></li><li><label><input type="checkbox"><span>Open with one of the five lines below.</span></label></li><li><label><input type="checkbox"><span>Say “if you qualify” and name Truemed.</span></label></li><li><label><input type="checkbox"><span>Close on tapping the link and choosing Truemed at checkout.</span></label></li><li><label><input type="checkbox"><span>Submit it in TRYBE, or send it to Nick, as soon as it's filmed.</span></label></li></ul><div class="eyebrow">The moment</div><div class="big">Many FSA plans reset at the end of the year, and the money left over is gone. December is when people go looking for something worth spending it on.</div><div class="eyebrow">What most people don't know</div><div class="big alt">Kenetik can be bought with HSA or FSA funds through <b>Truemed</b>, for people who qualify: a quick health survey at checkout, reviewed by a licensed provider.</div><div class="eyebrow">Who it's for</div><div class="big">Anyone with FSA or HSA dollars to spend, and especially the person who already buys Kenetik on their own card.</div><div class="eyebrow">Say it right</div><div class="big alt">Always say <b>if you qualify</b>. Never promise everyone qualifies, never quote a savings number, and never say it treats or prevents anything.</div>
+<div class="eyebrow">What a great video covers</div>
+<div class="formula">
+<div class="step"><div class="sh"><span class="sn">1</span><span class="st">Hook</span></div><p>Open in the first 1 to 3 seconds with one of your lines below.</p></div>
+<div class="step"><div class="sh"><span class="sn">2</span><span class="st">The problem</span></div><p>People have FSA money they're about to lose and nothing they actually want to spend it on.</p></div>
+<div class="step"><div class="sh"><span class="sn">3</span><span class="st">The solution</span></div><p>Kenetik, caffeine-free brain fuel, bought with those funds through Truemed at checkout, for people who qualify.</p></div>
+<div class="step cta"><div class="sh"><span class="sn">4</span><span class="st">Close</span></div><p>Tell people to tap the link, choose Truemed at checkout and see if they qualify.</p></div>
+</div><p class="note">Talking to camera with the can in hand, and your phone or laptop at checkout if you can show it. Keep it under 30 seconds: the moment, what most people don't know, how it works, then the close.</p><p class="say"><span>Say it right</span><b>Kenetik</b> is said “kuh-NET-ik,” like kinetic. <b>Ketones</b> is said “KEE-tones.”</p>
+<div class="eyebrow">Your 5 hooks</div><div class="msgs"><div class="hook"><div class="mnum">1</div><div class="mbody"><div class="mhead">“If you've got FSA money that resets at the end of the year, don't let it go to waste.”</div><div class="msay"><span>Video idea</span>Straight to camera, then the can, then your phone at checkout.</div><div class="mwhy"><span>Why it works</span>It names the deadline people are already worried about in the first second.</div></div></div><div class="hook"><div class="mnum">2</div><div class="mbody"><div class="mhead">“Did you know you can use your HSA or FSA on Kenetik? If you qualify, here's how.”</div><div class="msay"><span>Video idea</span>A quick how-to: pick Truemed at checkout, answer the survey, done.</div><div class="mwhy"><span>Why it works</span>Most people have no idea, so the news itself is the hook.</div></div></div><div class="hook"><div class="mnum">3</div><div class="mbody"><div class="mhead">“Use it or lose it. Here's what I'd spend my leftover FSA dollars on.”</div><div class="msay"><span>Video idea</span>Hold up the Best Sellers Variety pack and name the three flavors.</div><div class="mwhy"><span>Why it works</span>It turns a chore people put off into something they actually want.</div></div></div><div class="hook"><div class="mnum">4</div><div class="mbody"><div class="mhead">“Your FSA card works for more than contact solution and bandages.”</div><div class="msay"><span>Video idea</span>Show the usual drugstore haul, then swap in a box of Kenetik.</div><div class="mwhy"><span>Why it works</span>A little humor about a thing everyone does in December.</div></div></div><div class="hook"><div class="mnum">5</div><div class="mbody"><div class="mhead">“Before your FSA money resets, check whether you qualify for this.”</div><div class="msay"><span>Video idea</span>Walk through the Truemed step on your phone, then crack a can.</div><div class="mwhy"><span>Why it works</span>It sets up the one thing we need people to do: see if they qualify.</div></div></div></div><div class="eyebrow">See it in action: one full read (an example, not a script)</div><div class="northstar"><p>“If you've got FSA money that resets at the end of the year, don't let it go to waste.<br><br>Most people don't know this, but you can use your HSA or FSA funds on Kenetik through Truemed, if you qualify. At checkout you pick Truemed, answer a quick health survey, and a licensed provider reviews it.<br><br>Kenetik is caffeine-free brain fuel: 12 grams of ketones in a can, for clear, calm focus with no caffeine.<br><br>The easy one to start with is the Best Sellers Variety pack: Raspberry Lychee, Golden Pear and Dave Asprey's signature Blueberry Acai.<br><br>Tap the link, choose Truemed at checkout, and see if you qualify before your FSA money resets.”</p></div>
+<style>.qa{display:grid;gap:10px;}.qa .q{border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:#fff;}.qa .qq{font-family:var(--display);font-weight:800;font-size:18px;line-height:1.3;color:var(--ink);}.qa .qa-a{font-size:16px;line-height:1.5;color:var(--ink2);margin-top:6px;}</style><div class="eyebrow">Questions you'll get</div><div class="qa"><div class="q"><div class="qq">Do HSA funds expire too?</div><div class="qa-a"><b>Usually not.</b> HSA money generally rolls over from year to year. It's FSA money that often resets at the end of the year, so lead with FSA.</div></div><div class="q"><div class="qq">Does everyone qualify?</div><div class="qa-a"><b>No, and never say they do.</b> Truemed asks a few health questions at checkout, and a licensed provider decides.</div></div><div class="q"><div class="qq">Where do people buy?</div><div class="qa-a"><b>At drinkkenetik.com/pages/hsa-fsa,</b> choosing Truemed at checkout.</div></div></div>
+<div class="eyebrow">Do's and don'ts</div><div class="twocol">
+<div class="pillar pos"><h4>Do</h4><ul><li>Always say “if you qualify.”</li><li>Name <b>Truemed</b>, so people know what to pick at checkout.</li><li>Lead with FSA money resetting. HSA money usually rolls over, so it's the bonus, not the deadline.</li><li>Say <b>brain fuel</b> once, and that there's no caffeine.</li><li>Don't quote a savings number or a tax figure, and don't say Kenetik treats or prevents anything.</li></ul></div>
+<div class="pillar neg"><h4>Don't</h4><ul><li>Call it an energy drink (you're contrasting against them).</li><li>Open with caffeine or ketones.</li><li>Over-produce it.</li><li>Cram everything into the opener.</li></ul></div>
+</div><p class="rule"><span class="lbl">Claims</span><span id="claims-rule"></span><a class="lnk" href="/hooks/#start-here">See what you can claim, on the hooks page</a></p>
+<script>fetch('../data/hooks-data.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){var t=d&&d.claims_rule;if(typeof t==='string'&&t){document.getElementById('claims-rule').textContent=t+' ';}}).catch(function(){});</script>
+<div class="recap"><h3>The bottom line</h3><p><b>FSA money resets, and Kenetik is eligible through Truemed if you qualify.</b> Open with the deadline, say <b>brain fuel</b> once, and close on tapping the link to see if you qualify.</p></div>
+</main></body></html>
