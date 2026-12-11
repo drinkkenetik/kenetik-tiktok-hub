@@ -579,9 +579,14 @@
       "serving": "one serving (one bottle in the study)"
     },
     {
-      "claim": "Kenetik raises your blood ketones fast, peaking about 15 minutes after you drink it.",
+      "claim": "In Kenetik's own testing, blood ketones are rising within 15 minutes of a serving.",
       "kind": "benefit",
       "serving": "one serving, about 10 g of ketones"
+    },
+    {
+      "claim": "In a University of Pennsylvania study, Kenetik raised blood ketones several times higher than butanediol, Ketone IQ's active ingredient, and kept them higher for the three hours measured.",
+      "kind": "benefit",
+      "serving": "the study's doses: Kenetik about 25 g of ketones (the unpublished data on file); the butanediol arm's dose not yet confirmed"
     },
     {
       "claim": "Ketones help keep your blood oxygen up in thin air.",
