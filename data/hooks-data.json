@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "written_by": "scripts/hooks_hub_extract.py for the first write; since 2026-11-08 every write goes through scripts/hubs_writer.py: the Monday turn writes the machine fields from 7-2, the console writes decisions, and people write the editorial fields with its set, put and apply verbs",
   "rules_version": "hooks-config@23a3129e · claims@c0cad85e · reader@4bc1536f",
   "footer": "Kenetik Creator Hub · Hook performance from our TikTok Shop and Meta ad campaigns, measured on each video's spoken opening line. Refreshed weekly. Figures are past performance and not a guarantee of what any individual video will earn.",
@@ -22002,9 +22002,9 @@
         "videos_made": 1,
         "converting_videos": 1,
         "distinct_creators": 1,
-        "revenue_usd": 341.74,
-        "as_of": "2026-12-10",
-        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-13 and 2026-12-10. One creator so far."
+        "revenue_usd": 580.94,
+        "as_of": "2026-12-13",
+        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-16 and 2026-12-13. One creator so far."
       },
       "rules": {
         "checked_on": "2026-12-06",
@@ -22012,6 +22012,33 @@
         "broken": []
       },
       "angle_id_proposed": "unclassified"
+    },
+    "h-0726": {
+      "hook_id": "h-0726",
+      "text": "New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.",
+      "source": {
+        "kind": "quoted",
+        "creator": "7494533211920566194",
+        "euka_video_id": "7717109414368398623",
+        "video_url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
+        "verified_against": "transcript",
+        "verified_on": "2026-12-13",
+        "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
+        "how": "quoted from a video that outsold a Top 10 card over the turn's window"
+      },
+      "proof": {
+        "videos_made": "UNKNOWN",
+        "converting_videos": "UNKNOWN",
+        "distinct_creators": "UNKNOWN",
+        "revenue_usd": "UNKNOWN",
+        "as_of": "2026-12-13",
+        "how": "no video has been read against this line yet"
+      },
+      "rules": {
+        "checked_on": "2026-12-13",
+        "passed": true,
+        "broken": []
+      }
     }
   },
   "tabs": [
@@ -22608,7 +22635,7 @@
         },
         {
           "block": "stamp",
-          "text": "Updated 6 December 2026",
+          "text": "Updated 13 December 2026",
           "note": "· TikTok Shop sales only · refreshed weekly"
         },
         {
@@ -22736,10 +22763,10 @@
                 "note": "TikTok Shop · 5 orders",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
@@ -22816,10 +22843,10 @@
                 "note": "TikTok Shop · 2 orders",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
@@ -22876,10 +22903,10 @@
                 "note": "TikTok Shop · 5 orders",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
@@ -22916,10 +22943,10 @@
                 "note": "TikTok Shop · 2 orders",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
@@ -22996,10 +23023,10 @@
                 "note": "TikTok Shop · 3 orders",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
@@ -23036,10 +23063,10 @@
                 "note": "TikTok Shop · 1 order",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
@@ -23123,30 +23150,46 @@
               "quote": "“Not 6, not 12. You get 24 cans in this 4 flavor variety pack.”",
               "name": "Greg C.",
               "sales": {
-                "figure": "$6,338",
-                "note": "TRYBE · 77 sales",
+                "figure": "$6,145",
+                "note": "TRYBE · 74 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
-              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/6c50ef17-cf16-436c-a09e-292cbd678f49/thumbnail_6c50ef17-cf16-436c-a09e-292cbd678f49.jpg",
+              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/756550b3-7435-42d7-ae89-a8a1c50ccd62/thumbnail_756550b3-7435-42d7-ae89-a8a1c50ccd62.jpg",
               "image_alt": "Creator video",
-              "quote": "“I've been waiting for this. Holy cow.”",
+              "quote": "“How many heart attack stories have to be told before people stop drinking caffeinated energy drinks?”",
               "name": "Caleb G.",
               "sales": {
-                "figure": "$2,893",
-                "note": "TRYBE · 37 sales",
+                "figure": "$2,920",
+                "note": "TRYBE · 39 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
+              }
+            },
+            {
+              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/2d626abd-0477-4208-a7de-965b68681142/thumbnail_2d626abd-0477-4208-a7de-965b68681142.jpg",
+              "image_alt": "Creator video",
+              "quote": "“12 grams of ketones so your brain is actually getting fuel.”",
+              "name": "KJ R.",
+              "sales": {
+                "figure": "$1,395",
+                "note": "TRYBE · 14 sales",
+                "source": "trybe",
+                "window": {
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
+                },
+                "as_of": "2026-12-13"
               }
             },
             {
@@ -23159,26 +23202,10 @@
                 "note": "TRYBE · 15 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
-              }
-            },
-            {
-              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/2d626abd-0477-4208-a7de-965b68681142/thumbnail_2d626abd-0477-4208-a7de-965b68681142.jpg",
-              "image_alt": "Creator video",
-              "quote": "“12 grams of ketones so your brain is actually getting fuel.”",
-              "name": "KJ R.",
-              "sales": {
-                "figure": "$1,112",
-                "note": "TRYBE · 11 sales",
-                "source": "trybe",
-                "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
-                },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
@@ -23191,26 +23218,26 @@
                 "note": "TRYBE · 10 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             },
             {
-              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/c69a804a-df0f-4c5b-a273-5c15857b790c/thumbnail_c69a804a-df0f-4c5b-a273-5c15857b790c.jpg",
+              "image": "https://cdn.jointrybe.com/tmp/thumbnail_c448b043-db7c-4bf5-ae17-2287e93318aa.jpg",
               "image_alt": "Creator video",
-              "quote": "“Oh, we're still drinking Kenetik. And my reason's simple. I drink this, I don't have a crash at the end of the day.”",
-              "name": "Brandon (.",
+              "quote": "“If you've been waiting on Kenetik to go on sale, now's your chance to stock up.”",
+              "name": "Aaron J.",
               "sales": {
-                "figure": "$451",
-                "note": "TRYBE · 5 sales",
+                "figure": "$442",
+                "note": "TRYBE · 4 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-08",
-                  "end": "2026-12-06"
+                  "start": "2026-09-15",
+                  "end": "2026-12-13"
                 },
-                "as_of": "2026-12-06"
+                "as_of": "2026-12-13"
               }
             }
           ]
@@ -26440,7 +26467,150 @@
       ]
     }
   ],
-  "changes_pending": [],
+  "changes_pending": [
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0726",
+      "out": "h-0280",
+      "owner": "nick",
+      "since": "2026-12-13",
+      "evidence": {
+        "in": {
+          "text": "New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.",
+          "source": {
+            "kind": "quoted",
+            "creator": "7494533211920566194",
+            "euka_video_id": "7717109414368398623",
+            "video_url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
+            "verified_against": "transcript",
+            "verified_on": "2026-12-13",
+            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
+            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
+          },
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "creators": "UNKNOWN",
+            "revenue_usd": 623.59,
+            "window": {
+              "start": "2026-09-15",
+              "end": "2026-12-13"
+            }
+          },
+          "rules": {
+            "passed": true,
+            "broken": [],
+            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
+            "checked_on": "2026-12-13"
+          }
+        },
+        "out": {
+          "text": "“With that mid-afternoon crash a lot of times we go to reach for more caffeine and then we’re restless.”",
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "revenue_usd": 174.37
+          },
+          "why": "its video has $174 in TikTok Shop sales, the least of the ten",
+          "position": 9,
+          "video_id": "7693329256230718733"
+        },
+        "card": {
+          "video_id": "7717109414368398623",
+          "url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
+          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7717109414368398623.webp",
+          "image_alt": "Creator video",
+          "tag": "",
+          "quote": "“New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.”",
+          "handle": "@healthy.lifestyle.vibe",
+          "figure": "$624",
+          "note": "TikTok Shop · 14 orders",
+          "sales": {
+            "figure": "$624",
+            "note": "TikTok Shop · 14 orders",
+            "source": "tiktok_shop",
+            "window": {
+              "start": "2026-09-15",
+              "end": "2026-12-13"
+            },
+            "as_of": "2026-12-13"
+          }
+        },
+        "verified": "transcript",
+        "how": "This video sold $624 on TikTok Shop over the turn's window and is not on the Top 10, which says it lists the ten videos that sold the most. It would take the place of the card whose video has $174 in TikTok Shop sales. Approving it replaces the card and its line together; the card's short tag starts empty for you to write."
+      }
+    },
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0725",
+      "out": "h-0276",
+      "owner": "nick",
+      "since": "2026-12-13",
+      "evidence": {
+        "in": {
+          "text": "It finally happened! Kenetik finally put all three of their limited edition flavors into a 12-pack. So right now for a limited time, you can get four of their Raspberry Lychee, four of their Golden",
+          "source": {
+            "kind": "quoted",
+            "creator": "7494016372948042911",
+            "euka_video_id": "7713828137921940766",
+            "video_url": "https://www.tiktok.com/@thededicateddad/video/7713828137921940766",
+            "verified_against": "transcript",
+            "verified_on": "2026-12-06",
+            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
+            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
+          },
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "creators": "UNKNOWN",
+            "revenue_usd": 580.94,
+            "window": {
+              "start": "2026-09-15",
+              "end": "2026-12-13"
+            }
+          },
+          "rules": {
+            "passed": true,
+            "broken": [],
+            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
+            "checked_on": "2026-12-13"
+          }
+        },
+        "out": {
+          "text": "“Completely caffeine-free. It’s not going to leave you with the jitters that pre-workout gives you.”",
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "revenue_usd": 200.46
+          },
+          "why": "its video has $200 in TikTok Shop sales, the least of the ten",
+          "position": 5,
+          "video_id": "7693673371019529502"
+        },
+        "card": {
+          "video_id": "7713828137921940766",
+          "url": "https://www.tiktok.com/@thededicateddad/video/7713828137921940766",
+          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7713828137921940766.webp",
+          "image_alt": "Creator video",
+          "tag": "",
+          "quote": "“It finally happened! Kenetik finally put all three of their limited edition flavors into a 12-pack. So right now for a limited time, you can get four of their Raspberry Lychee, four of their Golden”",
+          "handle": "@thededicateddad",
+          "figure": "$581",
+          "note": "TikTok Shop · 10 orders",
+          "sales": {
+            "figure": "$581",
+            "note": "TikTok Shop · 10 orders",
+            "source": "tiktok_shop",
+            "window": {
+              "start": "2026-09-15",
+              "end": "2026-12-13"
+            },
+            "as_of": "2026-12-13"
+          }
+        },
+        "verified": "transcript",
+        "how": "This video sold $581 on TikTok Shop over the turn's window and is not on the Top 10, which says it lists the ten videos that sold the most. It would take the place of the card whose video has $200 in TikTok Shop sales. Approving it replaces the card and its line together; the card's short tag starts empty for you to write."
+      }
+    }
+  ],
   "decisions": [
     {
       "kind": "hook_swap",
@@ -32048,7 +32218,7 @@
       },
       {
         "block": "stamp",
-        "text": "Updated 6 December 2026",
+        "text": "Updated 13 December 2026",
         "note": "· rolling 90-day window"
       },
       {
@@ -32168,10 +32338,10 @@
               "note": "TikTok Shop · 5 orders",
               "source": "tiktok_shop",
               "window": {
-                "start": "2026-09-08",
-                "end": "2026-12-06"
+                "start": "2026-09-15",
+                "end": "2026-12-13"
               },
-              "as_of": "2026-12-06"
+              "as_of": "2026-12-13"
             }
           },
           {
@@ -32188,10 +32358,10 @@
               "note": "TikTok Shop · 2 orders",
               "source": "tiktok_shop",
               "window": {
-                "start": "2026-09-08",
-                "end": "2026-12-06"
+                "start": "2026-09-15",
+                "end": "2026-12-13"
               },
-              "as_of": "2026-12-06"
+              "as_of": "2026-12-13"
             }
           },
           {
@@ -32228,10 +32398,10 @@
               "note": "TikTok Shop · 1 order",
               "source": "tiktok_shop",
               "window": {
-                "start": "2026-09-08",
-                "end": "2026-12-06"
+                "start": "2026-09-15",
+                "end": "2026-12-13"
               },
-              "as_of": "2026-12-06"
+              "as_of": "2026-12-13"
             }
           },
           {
