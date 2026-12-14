@@ -714,6 +714,17 @@ function render(){
   }).join('') + pages.map(pickerPanel).join('');
 }
 
+/* A panel's address in the link is its slug, unless the slug reads wrong to a creator: then it
+   gets a public address here. The address bar shows the public one, and the old slug still opens
+   the panel, so links already shared keep working (Nick, 2026-12-14: What's Selling is no longer
+   a top 10, so its link should not say one). */
+var ADDRESS = {'top-10-now': 'whats-selling'};
+function addressOf(slug){ return ADDRESS[slug] || slug; }
+function slugAt(address){
+  for(var s in ADDRESS){ if(ADDRESS[s] === address) return s; }
+  return address;
+}
+
 /* One panel shows at a time. The nav lights the destination the panel belongs to: an audience
    or tool tab lights the picker page it is reached from. */
 function showPanel(panel, slug){
@@ -727,7 +738,7 @@ function showPanel(panel, slug){
   /* On a phone the nav scrolls sideways, so the lit destination is brought into view. */
   var on = document.querySelector('.tab.active');
   if(on && on.parentNode){ on.parentNode.scrollLeft = on.offsetLeft - on.parentNode.offsetLeft - 16; }
-  if(slug && location.hash.replace('#', '') !== slug){ history.replaceState(null, '', '#' + slug); }
+  if(slug && location.hash.replace('#', '') !== addressOf(slug)){ history.replaceState(null, '', '#' + addressOf(slug)); }
   window.scrollTo(0, 0);
 }
 
@@ -739,8 +750,8 @@ function openSlug(slug){
 }
 
 function openFromHash(){
-  var h = (location.hash || '').replace('#', '').toLowerCase();
-  var panel = h && document.querySelector('.panel[data-slug="' + h.replace(/[^a-z0-9-]/g, '') + '"]');
+  var h = slugAt((location.hash || '').replace('#', '').toLowerCase().replace(/[^a-z0-9-]/g, ''));
+  var panel = h && document.querySelector('.panel[data-slug="' + h + '"]');
   if(panel){ showPanel(panel, h); return; }
   var first = document.querySelector('.panel');
   if(first) showPanel(first, '');
