@@ -22002,9 +22002,9 @@
         "videos_made": 1,
         "converting_videos": 1,
         "distinct_creators": 1,
-        "revenue_usd": 580.94,
-        "as_of": "2026-12-13",
-        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-16 and 2026-12-13. One creator so far."
+        "revenue_usd": 640.82,
+        "as_of": "2026-12-14",
+        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-17 and 2026-12-14. One creator so far."
       },
       "rules": {
         "checked_on": "2026-12-06",
@@ -22027,18 +22027,19 @@
         "how": "quoted from a video that outsold a Top 10 card over the turn's window"
       },
       "proof": {
-        "videos_made": "UNKNOWN",
-        "converting_videos": "UNKNOWN",
-        "distinct_creators": "UNKNOWN",
-        "revenue_usd": "UNKNOWN",
-        "as_of": "2026-12-13",
-        "how": "no video has been read against this line yet"
+        "videos_made": 1,
+        "converting_videos": 1,
+        "distinct_creators": 1,
+        "revenue_usd": 697.58,
+        "as_of": "2026-12-14",
+        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-17 and 2026-12-14. One creator so far."
       },
       "rules": {
         "checked_on": "2026-12-13",
         "passed": true,
         "broken": []
-      }
+      },
+      "angle_id_proposed": "unclassified"
     }
   },
   "tabs": [
@@ -26467,150 +26468,7 @@
       ]
     }
   ],
-  "changes_pending": [
-    {
-      "kind": "hook_swap",
-      "tab": "top-10-now",
-      "in": "h-0726",
-      "out": "h-0280",
-      "owner": "nick",
-      "since": "2026-12-13",
-      "evidence": {
-        "in": {
-          "text": "New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.",
-          "source": {
-            "kind": "quoted",
-            "creator": "7494533211920566194",
-            "euka_video_id": "7717109414368398623",
-            "video_url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
-            "verified_against": "transcript",
-            "verified_on": "2026-12-13",
-            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
-            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
-          },
-          "proof": {
-            "converting_videos": "UNKNOWN",
-            "creators": "UNKNOWN",
-            "revenue_usd": 623.59,
-            "window": {
-              "start": "2026-09-15",
-              "end": "2026-12-13"
-            }
-          },
-          "rules": {
-            "passed": true,
-            "broken": [],
-            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
-            "checked_on": "2026-12-13"
-          }
-        },
-        "out": {
-          "text": "“With that mid-afternoon crash a lot of times we go to reach for more caffeine and then we’re restless.”",
-          "proof": {
-            "converting_videos": "UNKNOWN",
-            "revenue_usd": 174.37
-          },
-          "why": "its video has $174 in TikTok Shop sales, the least of the ten",
-          "position": 9,
-          "video_id": "7693329256230718733"
-        },
-        "card": {
-          "video_id": "7717109414368398623",
-          "url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
-          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7717109414368398623.webp",
-          "image_alt": "Creator video",
-          "tag": "",
-          "quote": "“New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.”",
-          "handle": "@healthy.lifestyle.vibe",
-          "figure": "$624",
-          "note": "TikTok Shop · 14 orders",
-          "sales": {
-            "figure": "$624",
-            "note": "TikTok Shop · 14 orders",
-            "source": "tiktok_shop",
-            "window": {
-              "start": "2026-09-15",
-              "end": "2026-12-13"
-            },
-            "as_of": "2026-12-13"
-          }
-        },
-        "verified": "transcript",
-        "how": "This video sold $624 on TikTok Shop over the turn's window and is not on the Top 10, which says it lists the ten videos that sold the most. It would take the place of the card whose video has $174 in TikTok Shop sales. Approving it replaces the card and its line together; the card's short tag starts empty for you to write."
-      }
-    },
-    {
-      "kind": "hook_swap",
-      "tab": "top-10-now",
-      "in": "h-0725",
-      "out": "h-0276",
-      "owner": "nick",
-      "since": "2026-12-13",
-      "evidence": {
-        "in": {
-          "text": "It finally happened! Kenetik finally put all three of their limited edition flavors into a 12-pack. So right now for a limited time, you can get four of their Raspberry Lychee, four of their Golden",
-          "source": {
-            "kind": "quoted",
-            "creator": "7494016372948042911",
-            "euka_video_id": "7713828137921940766",
-            "video_url": "https://www.tiktok.com/@thededicateddad/video/7713828137921940766",
-            "verified_against": "transcript",
-            "verified_on": "2026-12-06",
-            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
-            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
-          },
-          "proof": {
-            "converting_videos": "UNKNOWN",
-            "creators": "UNKNOWN",
-            "revenue_usd": 580.94,
-            "window": {
-              "start": "2026-09-15",
-              "end": "2026-12-13"
-            }
-          },
-          "rules": {
-            "passed": true,
-            "broken": [],
-            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
-            "checked_on": "2026-12-13"
-          }
-        },
-        "out": {
-          "text": "“Completely caffeine-free. It’s not going to leave you with the jitters that pre-workout gives you.”",
-          "proof": {
-            "converting_videos": "UNKNOWN",
-            "revenue_usd": 200.46
-          },
-          "why": "its video has $200 in TikTok Shop sales, the least of the ten",
-          "position": 5,
-          "video_id": "7693673371019529502"
-        },
-        "card": {
-          "video_id": "7713828137921940766",
-          "url": "https://www.tiktok.com/@thededicateddad/video/7713828137921940766",
-          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7713828137921940766.webp",
-          "image_alt": "Creator video",
-          "tag": "",
-          "quote": "“It finally happened! Kenetik finally put all three of their limited edition flavors into a 12-pack. So right now for a limited time, you can get four of their Raspberry Lychee, four of their Golden”",
-          "handle": "@thededicateddad",
-          "figure": "$581",
-          "note": "TikTok Shop · 10 orders",
-          "sales": {
-            "figure": "$581",
-            "note": "TikTok Shop · 10 orders",
-            "source": "tiktok_shop",
-            "window": {
-              "start": "2026-09-15",
-              "end": "2026-12-13"
-            },
-            "as_of": "2026-12-13"
-          }
-        },
-        "verified": "transcript",
-        "how": "This video sold $581 on TikTok Shop over the turn's window and is not on the Top 10, which says it lists the ten videos that sold the most. It would take the place of the card whose video has $200 in TikTok Shop sales. Approving it replaces the card and its line together; the card's short tag starts empty for you to write."
-      }
-    }
-  ],
+  "changes_pending": [],
   "decisions": [
     {
       "kind": "hook_swap",
@@ -31818,6 +31676,30 @@
       "unanswered": false,
       "by": "the turn",
       "at": "2026-12-07",
+      "owner": "nick"
+    },
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0726",
+      "out": "h-0280",
+      "decision": "withdrawn",
+      "reason": "Today's run can't read any line on this tab, and a figure nobody read is never the weakest, so today's figures don't raise this swap.",
+      "unanswered": false,
+      "by": "the turn",
+      "at": "2026-12-14",
+      "owner": "nick"
+    },
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0725",
+      "out": "h-0276",
+      "decision": "withdrawn",
+      "reason": "Today's run can't read any line on this tab, and a figure nobody read is never the weakest, so today's figures don't raise this swap.",
+      "unanswered": false,
+      "by": "the turn",
+      "at": "2026-12-14",
       "owner": "nick"
     }
   ],
