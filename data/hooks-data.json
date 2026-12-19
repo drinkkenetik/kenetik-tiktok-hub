@@ -21179,12 +21179,12 @@
         "how": "quoted from a video that sold inside the proof window"
       },
       "proof": {
-        "videos_made": "UNKNOWN",
-        "converting_videos": "UNKNOWN",
-        "distinct_creators": "UNKNOWN",
-        "revenue_usd": "UNKNOWN",
-        "as_of": "2026-11-21",
-        "how": "no video has been read against this line yet"
+        "videos_made": 2,
+        "converting_videos": 0,
+        "distinct_creators": 0,
+        "revenue_usd": 0.0,
+        "as_of": "2026-12-18",
+        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-21 and 2026-12-18."
       },
       "rules": {
         "checked_on": "2026-11-01",
@@ -21974,9 +21974,9 @@
         "videos_made": 1,
         "converting_videos": 1,
         "distinct_creators": 1,
-        "revenue_usd": 640.82,
-        "as_of": "2026-12-14",
-        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-17 and 2026-12-14. One creator so far."
+        "revenue_usd": 923.76,
+        "as_of": "2026-12-18",
+        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-21 and 2026-12-18. One creator so far."
       },
       "rules": {
         "checked_on": "2026-12-06",
@@ -22002,9 +22002,9 @@
         "videos_made": 1,
         "converting_videos": 1,
         "distinct_creators": 1,
-        "revenue_usd": 1141.56,
-        "as_of": "2026-12-17",
-        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-20 and 2026-12-17. One creator so far."
+        "revenue_usd": 1181.37,
+        "as_of": "2026-12-18",
+        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-21 and 2026-12-18. One creator so far."
       },
       "rules": {
         "checked_on": "2026-12-13",
