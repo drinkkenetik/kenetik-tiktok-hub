@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "updated": "2026-12-13",
   "written_by": "scripts/hooks_hub_extract.py for the first write; since 2026-11-08 every write goes through scripts/hubs_writer.py: the Monday turn writes the machine fields from 7-2, the console writes decisions, and people write the editorial fields with its set, put and apply verbs",
-  "rules_version": "hooks-config@23a3129e · claims@c6027361 · reader@4bc1536f",
+  "rules_version": "hooks-config@23a3129e · claims@288d47b0 · reader@4bc1536f",
   "footer": "Kenetik Creator Hub · Hook performance from our TikTok Shop and Meta ad campaigns, measured on each video's spoken opening line. Refreshed weekly. Figures are past performance and not a guarantee of what any individual video will earn.",
   "top_now": {
     "window": {
@@ -21179,12 +21179,12 @@
         "how": "quoted from a video that sold inside the proof window"
       },
       "proof": {
-        "videos_made": 2,
+        "videos_made": 1,
         "converting_videos": 0,
         "distinct_creators": 0,
         "revenue_usd": 0.0,
-        "as_of": "2026-12-18",
-        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-21 and 2026-12-18."
+        "as_of": "2026-12-19",
+        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-22 and 2026-12-19."
       },
       "rules": {
         "checked_on": "2026-11-01",
