@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "written_by": "scripts/hooks_hub_extract.py for the first write; since 2026-11-08 every write goes through scripts/hubs_writer.py: the Monday turn writes the machine fields from 7-2, the console writes decisions, and people write the editorial fields with its set, put and apply verbs",
   "rules_version": "hooks-config@23a3129e · claims@22abdcec · reader@4bc1536f",
   "footer": "Kenetik Creator Hub · Hook performance from our TikTok Shop and Meta ad campaigns, measured on each video's spoken opening line. Refreshed weekly. Figures are past performance and not a guarantee of what any individual video will earn.",
@@ -21974,9 +21974,9 @@
         "videos_made": 1,
         "converting_videos": 1,
         "distinct_creators": 1,
-        "revenue_usd": 1235.6,
-        "as_of": "2026-12-26",
-        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-29 and 2026-12-26. One creator so far."
+        "revenue_usd": 1268.24,
+        "as_of": "2026-12-27",
+        "how": "Counted from the videos whose spoken opening matched this line and were posted between 2026-11-30 and 2026-12-27. One creator so far."
       },
       "rules": {
         "checked_on": "2026-12-06",
@@ -22040,6 +22040,33 @@
         "broken": []
       },
       "angle_id_proposed": "unclassified"
+    },
+    "h-0728": {
+      "hook_id": "h-0728",
+      "text": "And this is why you should always wait for the end of the year deal because Kenetik just dropped some of their flavors in their 12 packs and 24 packs for a really good deal.",
+      "source": {
+        "kind": "quoted",
+        "creator": "7494219717505222071",
+        "euka_video_id": "7721609244050492685",
+        "video_url": "https://www.tiktok.com/@dealswithconn/video/7721609244050492685",
+        "verified_against": "transcript",
+        "verified_on": "2026-12-27",
+        "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
+        "how": "quoted from a video that outsold a Top 10 card over the turn's window"
+      },
+      "proof": {
+        "videos_made": "UNKNOWN",
+        "converting_videos": "UNKNOWN",
+        "distinct_creators": "UNKNOWN",
+        "revenue_usd": "UNKNOWN",
+        "as_of": "2026-12-27",
+        "how": "no video has been read against this line yet"
+      },
+      "rules": {
+        "checked_on": "2026-12-27",
+        "passed": true,
+        "broken": []
+      }
     }
   },
   "tabs": [
@@ -22636,7 +22663,7 @@
         },
         {
           "block": "stamp",
-          "text": "Updated 20 December 2026",
+          "text": "Updated 27 December 2026",
           "note": "· TikTok Shop sales only · refreshed weekly"
         },
         {
@@ -22764,10 +22791,10 @@
                 "note": "TikTok Shop · 5 orders",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             },
             {
@@ -22844,10 +22871,10 @@
                 "note": "TikTok Shop · 2 orders",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             },
             {
@@ -23024,10 +23051,10 @@
                 "note": "TikTok Shop · 3 orders",
                 "source": "tiktok_shop",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             },
             {
@@ -23151,14 +23178,14 @@
               "quote": "“Not 6, not 12. You get 24 cans in this 4 flavor variety pack.”",
               "name": "Greg C.",
               "sales": {
-                "figure": "$6,380",
-                "note": "TRYBE · 77 sales",
+                "figure": "$5,611",
+                "note": "TRYBE · 69 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             },
             {
@@ -23167,14 +23194,14 @@
               "quote": "“How many heart attack stories have to be told before people stop drinking caffeinated energy drinks?”",
               "name": "Caleb G.",
               "sales": {
-                "figure": "$3,199",
-                "note": "TRYBE · 43 sales",
+                "figure": "$3,592",
+                "note": "TRYBE · 47 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             },
             {
@@ -23183,14 +23210,14 @@
               "quote": "“12 grams of ketones so your brain is actually getting fuel.”",
               "name": "KJ R.",
               "sales": {
-                "figure": "$1,517",
-                "note": "TRYBE · 16 sales",
+                "figure": "$1,752",
+                "note": "TRYBE · 19 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             },
             {
@@ -23203,10 +23230,10 @@
                 "note": "TRYBE · 15 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             },
             {
@@ -23219,26 +23246,26 @@
                 "note": "TRYBE · 10 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             },
             {
-              "image": "https://cdn.jointrybe.com/tmp/thumbnail_c448b043-db7c-4bf5-ae17-2287e93318aa.jpg",
+              "image": "https://cdn.jointrybe.com/brands/321cfca9-6381-4bed-8e47-d034302234ee/submissions/c69a804a-df0f-4c5b-a273-5c15857b790c/thumbnail_c69a804a-df0f-4c5b-a273-5c15857b790c.jpg",
               "image_alt": "Creator video",
-              "quote": "“If you've been waiting on Kenetik to go on sale, now's your chance to stock up.”",
-              "name": "Aaron J.",
+              "quote": "“Oh, we're still drinking Kenetik. And my reason's simple. I drink this, I don't have a crash at the end of the day.”",
+              "name": "Brandon H.",
               "sales": {
-                "figure": "$442",
-                "note": "TRYBE · 4 sales",
+                "figure": "$554",
+                "note": "TRYBE · 7 sales",
                 "source": "trybe",
                 "window": {
-                  "start": "2026-09-22",
-                  "end": "2026-12-20"
+                  "start": "2026-09-29",
+                  "end": "2026-12-27"
                 },
-                "as_of": "2026-12-20"
+                "as_of": "2026-12-27"
               }
             }
           ]
@@ -26468,7 +26495,218 @@
       ]
     }
   ],
-  "changes_pending": [],
+  "changes_pending": [
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0726",
+      "out": "7693672636966112543",
+      "owner": "nick",
+      "since": "2026-12-27",
+      "evidence": {
+        "in": {
+          "text": "New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.",
+          "source": {
+            "kind": "quoted",
+            "creator": "7494533211920566194",
+            "euka_video_id": "7717109414368398623",
+            "video_url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
+            "verified_against": "transcript",
+            "verified_on": "2026-12-27",
+            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
+            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
+          },
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "creators": "UNKNOWN",
+            "revenue_usd": 1539.44,
+            "window": {
+              "start": "2026-09-29",
+              "end": "2026-12-27"
+            }
+          },
+          "rules": {
+            "passed": true,
+            "broken": [],
+            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
+            "checked_on": "2026-12-27"
+          }
+        },
+        "out": {
+          "text": "@.outdoorsdad's card: “Highschool athlete approved. One, two, three, not four, five, six, seven, not eight, nine.”",
+          "hook_id": null,
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "revenue_usd": 102.57
+          },
+          "why": "$103 in TikTok Shop sales over 90 days, against $1,539 for the video coming in"
+        },
+        "card": {
+          "video_id": "7717109414368398623",
+          "url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
+          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7717109414368398623.webp",
+          "image_alt": "Creator video",
+          "tag": "",
+          "quote": "“New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.”",
+          "handle": "@healthy.lifestyle.vibe",
+          "figure": "$1,539",
+          "note": "TikTok Shop · 33 orders",
+          "sales": {
+            "figure": "$1,539",
+            "note": "TikTok Shop · 33 orders",
+            "source": "tiktok_shop",
+            "window": {
+              "start": "2026-09-29",
+              "end": "2026-12-27"
+            },
+            "as_of": "2026-12-27"
+          }
+        },
+        "verified": "transcript",
+        "how": "This video has $1,539 in TikTok Shop sales over 90 days and no card on this tab. It would take the place of the card whose video has $103. Approving it replaces the card. No line to borrow came from its video, so those stay as they are. The card's short tag starts empty for you to write."
+      }
+    },
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0727",
+      "out": "7693329256230718733",
+      "owner": "nick",
+      "since": "2026-12-27",
+      "evidence": {
+        "in": {
+          "text": "I'm so mad at this company right now, you bet. Not the product, I love the product. I bought two of them.",
+          "source": {
+            "kind": "quoted",
+            "creator": "7495993246711253433",
+            "euka_video_id": "7716873270322138382",
+            "video_url": "https://www.tiktok.com/@blackfridaybrian/video/7716873270322138382",
+            "verified_against": "transcript",
+            "verified_on": "2026-12-27",
+            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
+            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
+          },
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "creators": "UNKNOWN",
+            "revenue_usd": 849.52,
+            "window": {
+              "start": "2026-09-29",
+              "end": "2026-12-27"
+            }
+          },
+          "rules": {
+            "passed": true,
+            "broken": [],
+            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
+            "checked_on": "2026-12-27"
+          }
+        },
+        "out": {
+          "text": "@discountcomp's card: “If ur card declines on this then we need to have a serious chat bc it's offensively cheap right now...”",
+          "hook_id": null,
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "revenue_usd": 174.37
+          },
+          "why": "$174 in TikTok Shop sales over 90 days, against $850 for the video coming in"
+        },
+        "card": {
+          "video_id": "7716873270322138382",
+          "url": "https://www.tiktok.com/@blackfridaybrian/video/7716873270322138382",
+          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7716873270322138382.webp",
+          "image_alt": "Creator video",
+          "tag": "",
+          "quote": "“I'm so mad at this company right now, you bet. Not the product, I love the product. I bought two of them.”",
+          "handle": "@blackfridaybrian",
+          "figure": "$850",
+          "note": "TikTok Shop · 15 orders",
+          "sales": {
+            "figure": "$850",
+            "note": "TikTok Shop · 15 orders",
+            "source": "tiktok_shop",
+            "window": {
+              "start": "2026-09-29",
+              "end": "2026-12-27"
+            },
+            "as_of": "2026-12-27"
+          }
+        },
+        "verified": "transcript",
+        "how": "This video has $850 in TikTok Shop sales over 90 days and no card on this tab. It would take the place of the card whose video has $174. Approving it replaces the card. No line to borrow came from its video, so those stay as they are. The card's short tag starts empty for you to write."
+      }
+    },
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0728",
+      "out": "7693673371019529502",
+      "owner": "nick",
+      "since": "2026-12-27",
+      "evidence": {
+        "in": {
+          "text": "And this is why you should always wait for the end of the year deal because Kenetik just dropped some of their flavors in their 12 packs and 24 packs for a really good deal.",
+          "source": {
+            "kind": "quoted",
+            "creator": "7494219717505222071",
+            "euka_video_id": "7721609244050492685",
+            "video_url": "https://www.tiktok.com/@dealswithconn/video/7721609244050492685",
+            "verified_against": "transcript",
+            "verified_on": "2026-12-27",
+            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
+            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
+          },
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "creators": "UNKNOWN",
+            "revenue_usd": 411.65,
+            "window": {
+              "start": "2026-09-29",
+              "end": "2026-12-27"
+            }
+          },
+          "rules": {
+            "passed": true,
+            "broken": [],
+            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
+            "checked_on": "2026-12-27"
+          }
+        },
+        "out": {
+          "text": "@.outdoorsdad's card: “Want off caffeine? For a limited time you get one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve.”",
+          "hook_id": null,
+          "proof": {
+            "converting_videos": "UNKNOWN",
+            "revenue_usd": 200.46
+          },
+          "why": "$200 in TikTok Shop sales over 90 days, against $412 for the video coming in"
+        },
+        "card": {
+          "video_id": "7721609244050492685",
+          "url": "https://www.tiktok.com/@dealswithconn/video/7721609244050492685",
+          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7721609244050492685.webp",
+          "image_alt": "Creator video",
+          "tag": "",
+          "quote": "“And this is why you should always wait for the end of the year deal because Kinetix just dropped some of their flavors in their 12 packs and 24 packs for a really good deal.”",
+          "handle": "@dealswithconn",
+          "figure": "$412",
+          "note": "TikTok Shop · 11 orders",
+          "sales": {
+            "figure": "$412",
+            "note": "TikTok Shop · 11 orders",
+            "source": "tiktok_shop",
+            "window": {
+              "start": "2026-09-29",
+              "end": "2026-12-27"
+            },
+            "as_of": "2026-12-27"
+          }
+        },
+        "verified": "transcript",
+        "how": "This video has $412 in TikTok Shop sales over 90 days and no card on this tab. It would take the place of the card whose video has $200. Approving it replaces the card. No line to borrow came from its video, so those stay as they are. The card's short tag starts empty for you to write."
+      }
+    }
+  ],
   "decisions": [
     {
       "kind": "hook_swap",
