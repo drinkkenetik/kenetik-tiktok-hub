@@ -22859,17 +22859,17 @@
               }
             },
             {
-              "url": "https://www.tiktok.com/@discountcomp/video/7693329256230718733",
-              "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7693329256230718733.webp",
+              "url": "https://www.tiktok.com/@blackfridaybrian/video/7716873270322138382",
+              "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7716873270322138382.webp",
               "image_alt": "Creator video",
-              "tag": "Leads with the price",
-              "quote": "“If ur card declines on this then we need to have a serious chat bc it's offensively cheap right now...”",
-              "handle": "@discountcomp",
-              "figure": "$174",
-              "note": "TikTok Shop · 2 orders",
+              "tag": "",
+              "quote": "“I'm so mad at this company right now, you bet. Not the product, I love the product. I bought two of them.”",
+              "handle": "@blackfridaybrian",
+              "figure": "$850",
+              "note": "TikTok Shop · 15 orders",
               "sales": {
-                "figure": "$174",
-                "note": "TikTok Shop · 2 orders",
+                "figure": "$850",
+                "note": "TikTok Shop · 15 orders",
                 "source": "tiktok_shop",
                 "window": {
                   "start": "2026-09-29",
@@ -26497,76 +26497,6 @@
     }
   ],
   "changes_pending": [
-    {
-      "kind": "hook_swap",
-      "tab": "top-10-now",
-      "in": "h-0727",
-      "out": "7693329256230718733",
-      "owner": "nick",
-      "since": "2026-12-27",
-      "evidence": {
-        "in": {
-          "text": "I'm so mad at this company right now, you bet. Not the product, I love the product. I bought two of them.",
-          "source": {
-            "kind": "quoted",
-            "creator": "7495993246711253433",
-            "euka_video_id": "7716873270322138382",
-            "video_url": "https://www.tiktok.com/@blackfridaybrian/video/7716873270322138382",
-            "verified_against": "transcript",
-            "verified_on": "2026-12-27",
-            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
-            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
-          },
-          "proof": {
-            "converting_videos": "UNKNOWN",
-            "creators": "UNKNOWN",
-            "revenue_usd": 849.52,
-            "window": {
-              "start": "2026-09-29",
-              "end": "2026-12-27"
-            }
-          },
-          "rules": {
-            "passed": true,
-            "broken": [],
-            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
-            "checked_on": "2026-12-27"
-          }
-        },
-        "out": {
-          "text": "@discountcomp's card: “If ur card declines on this then we need to have a serious chat bc it's offensively cheap right now...”",
-          "hook_id": null,
-          "proof": {
-            "converting_videos": "UNKNOWN",
-            "revenue_usd": 174.37
-          },
-          "why": "$174 in TikTok Shop sales over 90 days, against $850 for the video coming in"
-        },
-        "card": {
-          "video_id": "7716873270322138382",
-          "url": "https://www.tiktok.com/@blackfridaybrian/video/7716873270322138382",
-          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7716873270322138382.webp",
-          "image_alt": "Creator video",
-          "tag": "",
-          "quote": "“I'm so mad at this company right now, you bet. Not the product, I love the product. I bought two of them.”",
-          "handle": "@blackfridaybrian",
-          "figure": "$850",
-          "note": "TikTok Shop · 15 orders",
-          "sales": {
-            "figure": "$850",
-            "note": "TikTok Shop · 15 orders",
-            "source": "tiktok_shop",
-            "window": {
-              "start": "2026-09-29",
-              "end": "2026-12-27"
-            },
-            "as_of": "2026-12-27"
-          }
-        },
-        "verified": "transcript",
-        "how": "This video has $850 in TikTok Shop sales over 90 days and no card on this tab. It would take the place of the card whose video has $174. Approving it replaces the card. No line to borrow came from its video, so those stay as they are. The card's short tag starts empty for you to write."
-      }
-    },
     {
       "kind": "hook_swap",
       "tab": "top-10-now",
@@ -31906,6 +31836,18 @@
       "at": "2026-12-29",
       "owner": "nick",
       "video_in": "7717109414368398623"
+    },
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0727",
+      "out": "7693329256230718733",
+      "decision": "approve",
+      "reason": "Approved.",
+      "by": "Nick Lacagnina",
+      "at": "2026-12-29",
+      "owner": "nick",
+      "video_in": "7716873270322138382"
     }
   ],
   "grandfathered": [
