@@ -23039,17 +23039,17 @@
               }
             },
             {
-              "url": "https://www.tiktok.com/@.outdoorsdad/video/7693672636966112543",
-              "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7693672636966112543.webp",
+              "url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
+              "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7717109414368398623.webp",
               "image_alt": "Creator video",
-              "tag": "Says exactly what you get",
-              "quote": "“Highschool athlete approved. One, two, three, not four, five, six, seven, not eight, nine.”",
-              "handle": "@.outdoorsdad",
-              "figure": "$103",
-              "note": "TikTok Shop · 3 orders",
+              "tag": "",
+              "quote": "“New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.”",
+              "handle": "@healthy.lifestyle.vibe",
+              "figure": "$1,539",
+              "note": "TikTok Shop · 33 orders",
               "sales": {
-                "figure": "$103",
-                "note": "TikTok Shop · 3 orders",
+                "figure": "$1,539",
+                "note": "TikTok Shop · 33 orders",
                 "source": "tiktok_shop",
                 "window": {
                   "start": "2026-09-29",
@@ -26497,76 +26497,6 @@
     }
   ],
   "changes_pending": [
-    {
-      "kind": "hook_swap",
-      "tab": "top-10-now",
-      "in": "h-0726",
-      "out": "7693672636966112543",
-      "owner": "nick",
-      "since": "2026-12-27",
-      "evidence": {
-        "in": {
-          "text": "New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.",
-          "source": {
-            "kind": "quoted",
-            "creator": "7494533211920566194",
-            "euka_video_id": "7717109414368398623",
-            "video_url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
-            "verified_against": "transcript",
-            "verified_on": "2026-12-27",
-            "convention": "a line a creator said, taken from the transcript of this video rather than the caption under it",
-            "how": "quoted from a video that outsold a Top 10 card over the turn's window"
-          },
-          "proof": {
-            "converting_videos": "UNKNOWN",
-            "creators": "UNKNOWN",
-            "revenue_usd": 1539.44,
-            "window": {
-              "start": "2026-09-29",
-              "end": "2026-12-27"
-            }
-          },
-          "rules": {
-            "passed": true,
-            "broken": [],
-            "how": "This line passes the checks for an em dash, cart words, Kenetik named as another category, our own words for the work, caffeine named more than once, a claim with no proof on file and a deal in the lead.",
-            "checked_on": "2026-12-27"
-          }
-        },
-        "out": {
-          "text": "@.outdoorsdad's card: “Highschool athlete approved. One, two, three, not four, five, six, seven, not eight, nine.”",
-          "hook_id": null,
-          "proof": {
-            "converting_videos": "UNKNOWN",
-            "revenue_usd": 102.57
-          },
-          "why": "$103 in TikTok Shop sales over 90 days, against $1,539 for the video coming in"
-        },
-        "card": {
-          "video_id": "7717109414368398623",
-          "url": "https://www.tiktok.com/@healthy.lifestyle.vibe/video/7717109414368398623",
-          "image": "https://database.euka.ai/storage/v1/object/public/creator_videos_photos/7717109414368398623.webp",
-          "image_alt": "Creator video",
-          "tag": "",
-          "quote": "“New variety pack people! It's got four of their raspberry lychee, four golden pear, and oh yeah their newest addition, blueberry açaí. All three flavors are really good.”",
-          "handle": "@healthy.lifestyle.vibe",
-          "figure": "$1,539",
-          "note": "TikTok Shop · 33 orders",
-          "sales": {
-            "figure": "$1,539",
-            "note": "TikTok Shop · 33 orders",
-            "source": "tiktok_shop",
-            "window": {
-              "start": "2026-09-29",
-              "end": "2026-12-27"
-            },
-            "as_of": "2026-12-27"
-          }
-        },
-        "verified": "transcript",
-        "how": "This video has $1,539 in TikTok Shop sales over 90 days and no card on this tab. It would take the place of the card whose video has $103. Approving it replaces the card. No line to borrow came from its video, so those stay as they are. The card's short tag starts empty for you to write."
-      }
-    },
     {
       "kind": "hook_swap",
       "tab": "top-10-now",
@@ -31964,6 +31894,18 @@
       "by": "the turn",
       "at": "2026-12-21",
       "owner": "nick"
+    },
+    {
+      "kind": "hook_swap",
+      "tab": "top-10-now",
+      "in": "h-0726",
+      "out": "7693672636966112543",
+      "decision": "approve",
+      "reason": "Approved.",
+      "by": "Nick Lacagnina",
+      "at": "2026-12-29",
+      "owner": "nick",
+      "video_in": "7717109414368398623"
     }
   ],
   "grandfathered": [
